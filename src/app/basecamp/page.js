@@ -214,7 +214,7 @@ export default function BasecampPage() {
     {
       id: 6,
       name: "New Delhi",
-      date: "22nd January’27",
+      date: "12th March’27",
       image: delhi,
       price1: "Rs 9999",
       price2: "Rs 7999",
@@ -224,7 +224,7 @@ export default function BasecampPage() {
     {
       id: 7,
       name: "Bangalore",
-      date: "28th January’27",
+      date: "11th March’27",
       image: bangalore,
       price1: "Rs 9999",
       price2: "Rs 7999",
@@ -737,7 +737,7 @@ export default function BasecampPage() {
   const getPlanOptions = () => {
     if (!basecampLocation) return [];
 
-    if (basecampLocation === "New Delhi - 22nd January’27" || basecampLocation === "Bangalore - 28th January’27") {
+    if (basecampLocation === "New Delhi - 12th March’27" || basecampLocation === "Bangalore - 11th March’27") {
       return [
         { value: "7999", label: "Early Bird - For Individuals - ₹7999 + GST" },
         {
@@ -911,18 +911,18 @@ export default function BasecampPage() {
               <ul className="hero-form-info">
                 <li>
                   <i className="fa-solid fa-location-dot"></i>
-                  <span>New Delhi</span>
+                  <span>Bangalore</span>
                   <i className="fa-regular fa-calendar ms-3"></i>
                   <span>
-                    22<sup>nd</sup> Jan
+                    11<sup>th</sup> Mar
                   </span>
                 </li>
                 <li>
                   <i className="fa-solid fa-location-dot"></i>
-                  <span>Bangalore</span>
+                  <span>New Delhi</span>
                   <i className="fa-regular fa-calendar ms-3"></i>
                   <span>
-                    28<sup>th</sup> Jan
+                    12<sup>th</sup> Mar
                   </span>
                 </li>
               </ul>
@@ -1713,11 +1713,11 @@ export default function BasecampPage() {
                 {/* <option value="Delhi - 17th September’26">
                   Delhi - 17th September’26
                 </option> */}
-                <option value="New Delhi - 22nd January’27">
-                  New Delhi - 22nd January’27
+                <option value="Bangalore - 11th March’27">
+                  Bangalore - 11th March’27
                 </option>
-                <option value="Bangalore - 28th January’27">
-                  Bangalore - 28th January’27
+                <option value="New Delhi - 12th March’27">
+                  New Delhi - 12th March’27
                 </option>
               </Form.Select>
               <Form.Control.Feedback type="invalid">
